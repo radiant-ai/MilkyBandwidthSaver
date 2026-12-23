@@ -58,7 +58,7 @@
                 <artifactId>maven-jar-plugin</artifactId>
                 <version>2.3.1</version>
                 <configuration>
-                    <outputDirectory>D:/minecraft_dev/milky-2025/plugins/update</outputDirectory>
+                    <outputDirectory>D:/minecraft_dev/rigs/milky-2025/plugins/update</outputDirectory>
                 </configuration>
             </plugin>
         </plugins>
